@@ -1,69 +1,75 @@
-# INVICTUS — Smart Attendance & Academic Tracker
+# INVICTUS (V27.3.19)
 
-**Version:** `V27.3.18`  
-**Target Cohort:** BCA Sec-B  
+**INVICTUS** is a smart, student-focused academic companion crafted specifically for **BCA Sec-B**. It brings daily attendance tracking, dynamic timetables, lecture-wise insights, test records, and examination results together into an organized, offline-ready 6-semester environment.
 
-INVICTUS is a student-focused academic companion designed to streamline daily college attendance, dynamic lecture tracking, timetable exceptions, and assessment results across a 6-semester architecture.
+> *"Stay organized. Know your progress. Keep moving forward."*
 
 ---
 
 ## ✨ Key Features
 
-### 📅 Smart Day-Level Attendance
-- **Multi-Status Logging:** Record days as **Present** (Regular College Day, Exam Day, Custom), **Absent**, **Holiday**, or **Blank** (excluded from calculations).
-- **Submission Windows & Gates:** Tracks regular submission windows (`08:30 AM – 09:30 AM`) with automatic **Late Submission** flags, alongside a two-gate cross-semester and current-semester missed-date resolution flow.
-- **Bulk & Historical Management:** Mark date ranges at once, filter Attendance History by status/month, and view a 3-year interactive calendar (`August 2026 – July 2029`) with protected college holiday markers.
+### 📅 Smart Attendance Tracking
+* **Daily Attendance Submission:** Record college-day status (**Present**, **Absent**, **Holiday**, or **Blank**) with required reason validation and custom comments.
+* **Submission Windows & Late Tracking:** Standard Present submission window from **08:30 AM – 09:30 AM**, automatically flagging later entries as **Late Submissions**.
+* **Two-Gate Missed Attendance Resolution:** Automatically checks for unresolved historical dates across other semesters (Gate 1) and the current semester (Gate 2) before new submissions, complete with bulk **Mark Date Range** tools and temporary bypass options.
+* **Unified History & Multi-Year Calendar:** Filterable attendance logs and an interactive calendar spanning **August 2026 – July 2029** with semester-scoped holiday, blank, and weekend summaries.
 
-### 📚 Dynamic Timetable & Lecture Tracking
-- **Lecture-Level Outcomes:** Track individual slots as **Attended**, **Absent**, **Teacher Absent**, **No Classes**, **Class Test**, or **Surprise Test**.
-- **Schedule Exceptions:**
-  - **Set Replacement:** Swap out which lecture occupies a scheduled slot.
-  - **Set Adjustment:** Redirect attendance credit when attending a different subject during a scheduled period while preserving the original slot's analytics.
-  - **Set to Default:** Selectively revert adjustments, replacements, or both for any date.
-- **Unmarked Lecture Scanner:** Automatically detects unfinished past lectures on eligible days.
+### 📚 Dynamic Timetable & Lecture Management
+* **Daily Timetable:** Track scheduled classes day-by-day and mark individual lecture outcomes (**Attended**, **Absent**, **Teacher Absent**, **No Classes**) once their start time is reached.
+* **Schedule Exceptions:**
+  * **Set Replacement:** Swap out which lecture occupies a scheduled timetable slot.
+  * **Set Adjustment:** Attend a different subject/lab during a scheduled period while keeping the original slot tracked as *Teacher Absent* and routing attendance credit to the adjusted subject.
+  * **Set to Default:** Easily revert replacements, adjustments, or both for any date.
+* **Unmarked Lecture Scanner:** Quickly detect eligible past lectures that still require attendance status updates.
 
-### 🎓 Isolated 6-Semester Architecture
-- **Separated Data Stores:** Maintains independent working periods, timetables, subjects, attendance logs, and assessment records for **Semesters 1–6**.
-- **Unified Views:** Combines semester stores into read-only unified history and date-driven Dashboard reports while keeping edits safely scoped.
+### 📝 Assessments & Result Logs
+* **Comprehensive Result Tracking:** Maintain separate logs for **Class Tests**, **Surprise Tests**, and **Exam Results** (*Sessional*, *Internal*, and *University Exams*).
+* **Pending Results Queue:** Track incomplete exam entries via the Semester notification bell until all required marks and details are finalized.
+* **Custom Card Ordering:** Drag-and-drop exam result cards within exam categories to customize display order, saved independently per semester.
 
-### 📝 Assessment & Result Management
-- **Categorized Logs:** Track **Subject** performance, **Surprise Tests**, **Class Tests**, and **Exam Results** (Sessional, Internal, University).
-- **Pending Queue & Reordering:** Manage incomplete assessments via the pending results bell, and drag-and-drop exam cards to customize display order per semester and exam type.
+### 📈 Date-Driven Analytics Dashboard
+* **Progress Reports:** View weekly timetables alongside **Monthly** and **Semester-level** breakdowns for both day-level attendance and lecture-wise percentages.
+* **Isolated 6-Semester Architecture:** Clean separation of timetables, subjects, attendance stores, and results across **Semesters 1–6**, with independent temporary semester filters on dashboard cards.
 
-### 📈 Analytics & Dashboard
-- **Progress Reports:** Read-only **Monthly** and **Semester** breakdowns for both day-level attendance and lecture-wise percentages.
-- **Temporary Semester Filters:** Filter monthly dashboard cards by specific semesters (`Semesters 1–6`) without altering global session settings.
-
-### 💾 Offline-Ready Data & Customization
-- **Backup & Restore:** Full JSON/data **Export** and **Import** functionality to safeguard academic records.
-- **Profile Persistence:** Toggleable **Profile Saving** to retain profile photos, names, Gmail, and College Joining Dates even across logouts or full app data resets.
-- **UI & Security Controls:** Light/Dark appearance modes, adjustable font/display scaling, in-app notification reminders, and Student ID/Password management.
+### ⚙️ Account, Data & Customization
+* **Offline-Ready Backup & Restore:** Export and import JSON/app data backups, including custom exam card orders and attendance stores.
+* **Profile Saving:** Retain profile photo, name, Gmail, and **College Joining Date** across logouts or full app resets.
+* **In-App Notification Centre:** Built-in reminders for pending daily attendance and unmarked completed lectures.
+* **Personalization & Security:** Light/Dark themes, display zoom scaling, built-in interactive User Guide, and Student ID/Password management.
 
 ---
 
-## 🧭 App Structure
+## 🧭 App Navigation Structure
 
 | Tab | Core Responsibilities |
 | :--- | :--- |
-| **Attendance** | Submit daily attendance, resolve missed-date gates, filter history, and inspect the multi-year calendar. |
-| **Semester** | Manage the Daily Timetable, apply Schedule Exceptions, view Lecture Breakdowns, and log Submitted Results. |
-| **Dashboard** | Review date-driven Weekly, Monthly, and Semester attendance and lecture percentage reports. |
-| **Settings** | Configure Account details, active Semester, Notifications, Backups/Resets, Display scaling, and Security. |
+| **Attendance** | Submit daily attendance, resolve missed-date gates, filter Attendance History, and browse the multi-year calendar. |
+| **Semester** | Manage Daily Timetable, apply Schedule Exceptions, view Lecture Breakdowns, and log Test/Exam Results. |
+| **Dashboard** | Read-only weekly schedules, monthly status cards, and semester-wide attendance/lecture analytics. |
+| **Settings** | Configure Account details, active Semester, Notifications, Data Backups, Display Zoom, Security, Appearance, and User Guide. |
 
 ---
 
-## 🚀 Daily Workflow
+## 🔄 Standard Daily Workflow
 
-1. **Log Day Status:** Open **Attendance** and submit today's status (resolving or bypassing any prior unmarked-date gates).
-2. **Mark Lectures:** Navigate to **Semester → Daily Timetable** and record each lecture status once its scheduled start time is reached.
-3. **Handle Exceptions:** Tap the clock icon on a Regular College Day to apply a **Replacement** or **Adjustment** if the schedule changes.
-4. **Track Assessments:** Log class/surprise tests inline or complete pending exam entries via the **Results Bell**.
-5. **Monitor Progress:** Check **Lecture Wise Percentage** and **Dashboard** reports to stay on top of attendance thresholds.
+1. **Submit Daily Attendance:** Open **Attendance** and record your day status (*Present → Regular College Day*, *Absent*, *Holiday*, or *Blank*).
+2. **Resolve Missed Dates:** Clear any pending historical dates flagged by Gate 1 (cross-semester) or Gate 2 (current semester), or temporarily bypass them.
+3. **Mark Lectures:** Navigate to **Semester → Daily Timetable** and record outcomes as classes occur.
+4. **Handle Schedule Changes:** Use the timetable clock icon to apply a **Replacement** or **Adjustment** if classes change.
+5. **Log Assessments & Review:** Record test/exam marks in **All Submitted Results** and monitor overall percentages on the **Dashboard**.
 
 ---
 
-## 👨‍💻 Credits & License
+## 👨‍💻 App & Developer Info
 
-- **Developer:** Ritik Yadav  
-- **Design:** Crafted under AI Assistance  
-- **Copyright:** © 2026 INVICTUS — Attendance Tracker
+* **Developer:** Ritik Yadav
+* **Design & Development Assistance:** AI-Assisted
+* **Current Build Version:** `V27.3.19`
+* **Development Started:** 17 August 2026
+* **Target Cohort:** BCA Sec-B
+
+---
+
+## 📄 License
+
+© 2026 **INVICTUS — Attendance Tracker**. All rights reserved.
